@@ -12,7 +12,42 @@ Si vous désirez proposer une séance de séminaire, il vous suffit de contacter
 
 ## Programme du séminaire mensuel de l'association
 
-_à venir_
+### Séance de janvier 2027 : Appréhender l’expertise des banques centrales
+_**Mercredi 13 janvier 2027 de 17h à 19h à la MSH Paris-Nord (salle 413)**_
+
+- Thomas Grandjean (Université Paris-Dauphine - PSL)
+
+- Raphaël Ottmann (BETA, Université de Lorraine)
+
+
+### Séance de février 2027 : Financement de la transition climatique
+_**Mercredi 3 février 2027 de 17h à 19h à la MSH Paris-Nord (salle 413)**_
+
+- Philippine Cedrone (CSO, Sciences po Paris)
+  
+- Yoann Mallard (Granem, Université d'Angers)
+
+
+### Séance de mars 2027 : La régulation des cryptomonnaies
+_**Informations pratiques à venir**_
+
+- Héloïse Fioleau (CESSP, Université Paris 1)
+
+
+### Séance d'avril 2027 : Sociologie des indications boursiers
+_**Vendredi 23 avril 2027 de 17h à 19h à la MSH Paris-Nord (salle 413)**_
+
+- Tom Duterme (CriDIS, ICHEC Brussels Management School et UCLouvain)
+
+
+### Séance de mai 2027 : Élites financières d'hier et d'aujourd'hui
+_**Mercredi 26 mai 2027 de 17h à 19h à la MSH Paris-Nord (salle 413)**_
+
+- Sanja Beronja (Centre Marc Bloch)
+
+- Hugo Fraslin (EHESS)
+  
+
 
 ## Séances passées
 
