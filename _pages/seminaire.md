@@ -12,6 +12,10 @@ Si vous désirez proposer une séance de séminaire, il vous suffit de contacter
 
 ## Programme du séminaire mensuel de l'association
 
+_à venir_
+
+## Séances passées
+
 ### Séance de novembre 2026 : Appréhender l’expertise des banques centrales
 _**Mercredi 18 novembre 2026 de 17h à 19h à la MSH Paris-Nord (salle 413)**_
 
@@ -27,16 +31,6 @@ Nous nous focalisant ensuite sur l’explication la plus fréquente de l’infla
 _Résumé de la communication :_ 
 Le 9 juillet 2026, le Parlement européen a voté l’approbation du projet mené par la BCE, de produire une nouvelle forme de monnaie : l’euro numérique. Bien que ce dispositif soit présenté comme la clé de voute de la stratégie de souveraineté monétaire européenne à l’ère du numérique, l’euro numérique fait également l’objet d’une intense controverse sur les risques de panique bancaires qu’il engendrerait. Ces enjeux, loin d’apparaître avec ces débats, témoignent surtout de l’effacement des premières productions d’expertise sur les monnaies numériques de banque centrale, dont l’euro numérique porte toujours certaines caractéristiques, que met en tension la réorientation de ses objectifs politiques. 
 Dans cette présentation, on essaie de comprendre à l’aide d’une analyse de réseaux qui connecte les travaux d’expertise sur l’euro numérique, comment les modes de circulation de l’expertise monétaire contribuent à sélectionner les savoirs et orientent décisions politiques qui en découlent.
-
-
-
-### Séance de décembre 2026 : Socialisation des élites financières, d’hier et d’aujourd’hui
-_**Mercredi 9 décembre 2026 de 17h à 19h à la MSH Paris-Nord (salle 413)**_
-
-_À venir_
-
-
-## Séances passées
 
 ### Séance d'octobre 2026 : Financer les politiques économiques hors marché. Le crédit à moyen terme mobilisable dans l’après-guerre
 _**Mercredi 21 octobre 2026 de 17h30 à 19h30 à la MSH Paris-Nord (salle 413)**_
