@@ -12,12 +12,12 @@ Si vous désirez proposer une séance de séminaire, il vous suffit de contacter
 
 ## Programme du séminaire mensuel de l'association
 
-### Séance de janvier 2027 : Appréhender l’expertise des banques centrales
+### Séance de janvier 2027 : Restructurer le capital des entreprises françaises, hier et aujourd'hui
 _**Mercredi 13 janvier 2027 de 17h à 19h à la MSH Paris-Nord (salle 413)**_
 
-- Thomas Grandjean (Université Paris-Dauphine - PSL)
+- Thomas Grandjean (dost-doctorant à la Chaire Valeurs Coopératives & RSE, La Rochelle Université)
 
-- Raphaël Ottmann (BETA, Université de Lorraine)
+- Raphaël Ottmann (EconomiX, Université Paris-Nanterre)
 
 
 ### Séance de février 2027 : Financement de la transition climatique
